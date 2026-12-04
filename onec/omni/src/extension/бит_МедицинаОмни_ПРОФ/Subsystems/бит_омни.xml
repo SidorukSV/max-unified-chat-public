@@ -37,6 +37,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.бит_омни_ОтделенияПользователейMAX</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.бит_омни_УстановкаГрафиковРаботыКлиники</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.бит_омни_ДополнительныеОтделенияMAX</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.бит_омни_ИзмененияСообщенийMAX</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
